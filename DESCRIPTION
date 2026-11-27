@@ -1,17 +1,14 @@
 Package: wordsentiment
 Type: Package
-Title: What the Package Does (Title Case)
+Title: Word Sentiment Detection
 Version: 0.1.0
-Authors@R: c(
-    person(
-      "Jane", "Doe",
-      email = "jane@example.com",
-      role = c("aut", "cre")
-    )
-  )
-Description: More about what it does (maybe more than one line).
-    Continuation lines should be indented.
+Authors@R: person("Hien", "Bui", email = "thanh.hien.bui@ki.se", role = c("aut", "cre"))
+
+Description: Reads a text file, cleans it into a vector of words, matches the words against positive and negative word lists, and summarises how positive or negative the text is
 License: What license is it under?
+License: GPL-3
 Encoding: UTF-8
-LazyData: true
-Config/roxygen2/version: 8.1.1
+Roxygen: list(markdown = TRUE)
+Imports: utils
+URL: https://github.com/hienbui15/wordsentiment
+BugReports: https://github.com/hienbui15/wordsentiment/issues
